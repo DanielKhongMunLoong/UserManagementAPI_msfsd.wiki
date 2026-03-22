@@ -36,7 +36,7 @@ HTTP method: PUT
 
 ![4](https://github.com/user-attachments/assets/7693d1af-ea91-4685-8943-b6125e85e266)
 
-**5. HTTP GET on initial user id**
+**5. HTTP GET on existing user id to check modification**
 
 URL: http://localhost:5224/user/4
 
@@ -44,7 +44,7 @@ HTTP method: GET
 
 ![5](https://github.com/user-attachments/assets/c028bbcf-8f1e-4ee0-963e-72e08c6b5729)
 
-**6. HTTP DELETE on initial user id**
+**6. HTTP DELETE on existing user id**
 
 URL: http://localhost:5224/user/4
 
