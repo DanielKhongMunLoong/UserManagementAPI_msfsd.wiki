@@ -1,8 +1,8 @@
-UserManagementAPI_msfsd HTTP webservice operation example
+## UserManagementAPI_msfsd HTTP webservice operation example
 
 HTTP logging is shown in VS code terminal at bottom
 
-1. HTTP POST on login URL to retrieve token
+**1. HTTP POST on login URL to retrieve token**
 
 URL: http://localhost:5224/user/login
 
@@ -10,7 +10,7 @@ HTTP method: POST
 
 ![8](https://github.com/user-attachments/assets/5d3876f1-8c7f-4a40-a6c6-becfe72d7628)
 
-2. HTTP GET on initial database
+**2. HTTP GET on initial database**
 
 URL: http://localhost:5224/user/
 
@@ -18,7 +18,7 @@ HTTP method: GET
 
 ![1](https://github.com/user-attachments/assets/61f00865-6961-4264-9bb7-512d012d9f85)
 
-3. HTTP POST to create new user in database
+**3. HTTP POST to create new user in database**
 
 URL: http://localhost:5224/user/
 
@@ -28,7 +28,7 @@ HTTP method: POST
 
 ![3](https://github.com/user-attachments/assets/2dfddcc5-8912-435e-8a3e-845095546390)
 
-3. HTTP PUT to modify existing user ID in database
+**4. HTTP PUT to modify existing user ID in database**
 
 URL: http://localhost:5224/user/4
 
@@ -36,7 +36,7 @@ HTTP method: PUT
 
 ![4](https://github.com/user-attachments/assets/7693d1af-ea91-4685-8943-b6125e85e266)
 
-4. HTTP GET on initial user id
+**5. HTTP GET on initial user id**
 
 URL: http://localhost:5224/user/4
 
@@ -44,7 +44,7 @@ HTTP method: GET
 
 ![5](https://github.com/user-attachments/assets/c028bbcf-8f1e-4ee0-963e-72e08c6b5729)
 
-5. HTTP DELETE on initial user id
+**6. HTTP DELETE on initial user id**
 
 URL: http://localhost:5224/user/4
 
